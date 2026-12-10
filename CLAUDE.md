@@ -14,3 +14,8 @@
   2. Cloudflare R2 (free 10 GB), once the user provides a token with R2 edit rights (the current Cloudflare token can't reach R2).
 - Any old `res.cloudinary.com` URL is dead: map it to its file name in that repo's `media` branch (`media_store.base()`).
 - Cross-project service map: usefultools-dev/Fixpack `docs/service-maps/all-projects.md`.
+
+<!-- ai-skills-sop -->
+## AI skills SOP (owner directive 2026-12-10)
+- At the start of every session read `docs/sop/AI_SKILLS_SOP.md`. Use the matching skill in `.claude/skills/` for the task.
+- The owner's rules and this repo's master prompt always win over a skill.
